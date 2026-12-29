@@ -1,0 +1,111 @@
+{
+ "earthworks_m": {
+  "main": 13.0,
+  "slope48": 9.5,
+  "slope45": 10.5
+ },
+ "patch_fit_rms_m": 0.008,
+ "title": "Havsdalen Highland",
+ "difficulty": "Medium",
+ "length_m": 2499,
+ "drop_m": 674,
+ "grade_pct": 27,
+ "patches": 3728,
+ "kickers": 9,
+ "rails": 6,
+ "halfpipe": false,
+ "routes": {
+  "main": {
+   "time_s": 139.3,
+   "top_kmh": 145,
+   "slowest_kmh": 33,
+   "stuck": false,
+   "jumps": [
+    {
+     "at": 376,
+     "air_s": 1.43,
+     "dist": 20,
+     "impact": 8.3,
+     "from_kicker": true
+    },
+    {
+     "at": 802,
+     "air_s": 2.51,
+     "dist": 68,
+     "impact": 12.1,
+     "from_kicker": true
+    },
+    {
+     "at": 1030,
+     "air_s": 2.0,
+     "dist": 56,
+     "impact": 11.5,
+     "from_kicker": true
+    },
+    {
+     "at": 1468,
+     "air_s": 1.78,
+     "dist": 34,
+     "impact": 9.2,
+     "from_kicker": true
+    },
+    {
+     "at": 1696,
+     "air_s": 1.9,
+     "dist": 36,
+     "impact": 11.6,
+     "from_kicker": true
+    },
+    {
+     "at": 2014,
+     "air_s": 1.44,
+     "dist": 22,
+     "impact": 8.8,
+     "from_kicker": true
+    },
+    {
+     "at": 2266,
+     "air_s": 1.31,
+     "dist": 17,
+     "impact": 8.7,
+     "from_kicker": true
+    }
+   ]
+  },
+  "slope48": {
+   "time_s": 128.7,
+   "top_kmh": 100,
+   "slowest_kmh": 48,
+   "stuck": false,
+   "jumps": [
+    {
+     "at": 1080,
+     "air_s": 1.66,
+     "dist": 38,
+     "impact": 9.6,
+     "from_kicker": true
+    }
+   ]
+  },
+  "slope45": {
+   "time_s": 163.0,
+   "top_kmh": 90,
+   "slowest_kmh": 47,
+   "stuck": false,
+   "jumps": [
+    {
+     "at": 1312,
+     "air_s": 1.43,
+     "dist": 25,
+     "impact": 8.6,
+     "from_kicker": true
+    }
+   ]
+  }
+ },
+ "steepest_climb_pct": {
+  "main": -3.1,
+  "slope48": -3.9,
+  "slope45": 2.3
+ }
+}

@@ -1,0 +1,121 @@
+{
+ "earthworks_m": {
+  "main": 5.3,
+  "slope21": 17.2,
+  "slope23_black": 18.0,
+  "slope22": 19.3
+ },
+ "patch_fit_rms_m": 0.012,
+ "title": "Geilohovda Blackout",
+ "difficulty": "Hard",
+ "length_m": 2162,
+ "drop_m": 619,
+ "grade_pct": 29,
+ "patches": 3084,
+ "kickers": 9,
+ "rails": 6,
+ "halfpipe": false,
+ "routes": {
+  "main": {
+   "time_s": 116.0,
+   "top_kmh": 130,
+   "slowest_kmh": 33,
+   "stuck": false,
+   "jumps": [
+    {
+     "at": 310,
+     "air_s": 1.57,
+     "dist": 26,
+     "impact": 8.6,
+     "from_kicker": true
+    },
+    {
+     "at": 736,
+     "air_s": 2.18,
+     "dist": 45,
+     "impact": 10.9,
+     "from_kicker": true
+    },
+    {
+     "at": 1024,
+     "air_s": 2.09,
+     "dist": 57,
+     "impact": 10.8,
+     "from_kicker": true
+    },
+    {
+     "at": 1252,
+     "air_s": 1.76,
+     "dist": 45,
+     "impact": 11.9,
+     "from_kicker": true
+    },
+    {
+     "at": 1702,
+     "air_s": 1.99,
+     "dist": 43,
+     "impact": 11.7,
+     "from_kicker": true
+    },
+    {
+     "at": 1930,
+     "air_s": 1.73,
+     "dist": 38,
+     "impact": 10.2,
+     "from_kicker": true
+    }
+   ]
+  },
+  "slope21": {
+   "time_s": 140.0,
+   "top_kmh": 109,
+   "slowest_kmh": 30,
+   "stuck": false,
+   "jumps": [
+    {
+     "at": 1053,
+     "air_s": 1.73,
+     "dist": 42,
+     "impact": 9.6,
+     "from_kicker": true
+    }
+   ]
+  },
+  "slope23_black": {
+   "time_s": 66.6,
+   "top_kmh": 137,
+   "slowest_kmh": 24,
+   "stuck": false,
+   "jumps": [
+    {
+     "at": 508,
+     "air_s": 1.94,
+     "dist": 53,
+     "impact": 9.8,
+     "from_kicker": true
+    }
+   ]
+  },
+  "slope22": {
+   "time_s": 74.2,
+   "top_kmh": 106,
+   "slowest_kmh": 24,
+   "stuck": false,
+   "jumps": [
+    {
+     "at": 550,
+     "air_s": 1.73,
+     "dist": 39,
+     "impact": 8.9,
+     "from_kicker": true
+    }
+   ]
+  }
+ },
+ "steepest_climb_pct": {
+  "main": -3.2,
+  "slope21": 4.6,
+  "slope23_black": 0.5,
+  "slope22": 0.4
+ }
+}

@@ -1,0 +1,118 @@
+{
+ "earthworks_m": {
+  "main": 3.9,
+  "kikutloypa68": 5.2,
+  "eventyrloypa66": 3.8
+ },
+ "patch_fit_rms_m": 0.009,
+ "title": "Kikut Park Session",
+ "difficulty": "Easy",
+ "length_m": 2578,
+ "drop_m": 594,
+ "grade_pct": 23,
+ "patches": 3130,
+ "kickers": 10,
+ "rails": 9,
+ "halfpipe": true,
+ "routes": {
+  "main": {
+   "time_s": 154.9,
+   "top_kmh": 120,
+   "slowest_kmh": 31,
+   "stuck": false,
+   "jumps": [
+    {
+     "at": 130,
+     "air_s": 1.31,
+     "dist": 17,
+     "impact": 8.3,
+     "from_kicker": true
+    },
+    {
+     "at": 340,
+     "air_s": 1.77,
+     "dist": 30,
+     "impact": 11.1,
+     "from_kicker": true
+    },
+    {
+     "at": 658,
+     "air_s": 1.54,
+     "dist": 27,
+     "impact": 9.3,
+     "from_kicker": true
+    },
+    {
+     "at": 868,
+     "air_s": 1.51,
+     "dist": 25,
+     "impact": 9.1,
+     "from_kicker": true
+    },
+    {
+     "at": 1246,
+     "air_s": 1.62,
+     "dist": 22,
+     "impact": 10.3,
+     "from_kicker": true
+    },
+    {
+     "at": 1828,
+     "air_s": 1.99,
+     "dist": 48,
+     "impact": 10.3,
+     "from_kicker": true
+    },
+    {
+     "at": 2038,
+     "air_s": 1.7,
+     "dist": 39,
+     "impact": 10.9,
+     "from_kicker": true
+    },
+    {
+     "at": 2308,
+     "air_s": 1.33,
+     "dist": 12,
+     "impact": 9.9,
+     "from_kicker": true
+    }
+   ]
+  },
+  "kikutloypa68": {
+   "time_s": 113.3,
+   "top_kmh": 89,
+   "slowest_kmh": 33,
+   "stuck": false,
+   "jumps": [
+    {
+     "at": 938,
+     "air_s": 1.4,
+     "dist": 24,
+     "impact": 8.5,
+     "from_kicker": true
+    }
+   ]
+  },
+  "eventyrloypa66": {
+   "time_s": 60.3,
+   "top_kmh": 114,
+   "slowest_kmh": 33,
+   "stuck": false,
+   "jumps": [
+    {
+     "at": 476,
+     "air_s": 1.64,
+     "dist": 41,
+     "impact": 10.3,
+     "from_kicker": true
+    }
+   ]
+  }
+ },
+ "steepest_climb_pct": {
+  "main": -3.3,
+  "kikutloypa68": -4.0,
+  "eventyrloypa66": -3.2
+ }
+}
