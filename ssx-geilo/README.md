@@ -13,6 +13,9 @@ Snowboard courses built from the real slopes at Geilo, Norway, the resort in
 Lengths are in game metres. The real terrain is scaled up (2x sideways, 2.5x to 4x in
 height) because SSX courses are longer, wider and steeper than a family resort.
 
+![Vestlia](previews/vestlia_overview.jpg)
+![Halfpipe](previews/vestlia_halfpipe.jpg)
+
 ## Can I play these in SSX On Tour?
 
 **Not yet.** As of December 2026, the On Tour level code in
